@@ -1,102 +1,54 @@
-# 👋 Hi, I'm Nijo
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Nijo, site reliability and platform engineering. Reliability, from base image to postmortem: build, deliver, observe, respond.">
+</p>
 
-🚀 **Site Reliability Engineer | Platform Engineer | DevOps Specialist | Cloud Engineer**  
-🎯 Passionate about building scalable, resilient, and secure cloud-native infrastructure.
+I'm Nijo, a hands-on SRE. I automate reliability, make delivery easier for developers, and build observability in from the start.
 
----
+[LinkedIn](https://www.linkedin.com/in/npayyappilly) · [Writing](https://medium.com/@npayyappilly) · [Email](mailto:nijomon@gmail.com)
 
-## 🧭 About Me
+## The path to production
 
-I'm a hands-on SRE with a strong focus on automating reliability, improving developer workflows, and embedding observability at the heart of everything I build. My journey has taken me through designing multi-tenant Kubernetes platforms, implementing GitOps pipelines, and operationalizing cloud-native architectures at scale.
+### Build
+- **[container-base-image-builder](https://github.com/ngpayyappilly/container-base-image-builder)**: hardened Go, Java, Python and Node base images, scanned and signed.
+- **[image-factory](https://github.com/ngpayyappilly/image-factory)**: golden VM images built, tested, signed and promoted from Git. The AWS build path has run once on a real account; promotion and rollback are unit-tested only.
 
----
-## 🧠 Skills & Expertise
+### Deliver
+- **[your-own-gitops-platform](https://github.com/ngpayyappilly/your-own-gitops-platform)**: Kubernetes delivery with Argo CD, Argo Rollouts, Kargo and Kyverno.
 
-### 👨‍💻 Developer Skills
-- **Languages**: Java, Python (Intermediate), Golang (Intermediate), Bash
-- **Frameworks**: Spring Boot, Spring MVC, Spring Data, Spring WebFlux, Spring AI, Spring Actuator, FastAPI, Flask
-- **Tools**: Git, GitHub Actions, REST/gRPC APIs, Postman
-- **Practices**: Clean Code, CI/CD, Testing (JUnit, Pytest), Observability Instrumentation
+### Observe
+- **[ObservabilityAsCode](https://github.com/ngpayyappilly/ObservabilityAsCode)**: Dynatrace SLOs, alerts and dashboards as code, scaffolded into service repositories and deployed by Argo CD.
 
----
+### Respond
+- **[your-google-sre-skills](https://github.com/ngpayyappilly/your-google-sre-skills)**: 57 SRE playbooks as a Claude skill, informed by Google's SRE books (not affiliated with Google).
+- **[author-your-incident-rca](https://github.com/ngpayyappilly/author-your-incident-rca)**: an agent skill that drafts blameless, evidence-cited RCAs and checks them with a validator.
 
-### 🛠️ SRE / DevOps Skills
-- **Infrastructure as Code**: Terraform (Intermediate), Helm, Ansible (Beginner)
-- **Containers & Orchestration**: Docker, Kubernetes
-- **Service Mesh**: Istio, Envoy
-- **Monitoring & Observability**: Prometheus, Grafana, Datadog, OpenTelemetry, StatsD, Micrometer
-- **Resilience Engineering**: SLOs, Chaos Engineering, Load Testing (K6, JMeter, Gatling)
-- **Incident Management**: PagerDuty, Slack Automation, Runbooks, RCA
+## Also in the workshop
 
----
+- **[devctl](https://github.com/ngpayyappilly/devctl)**: a Go CLI for everyday Git, Kubernetes, AWS and network tasks, extensible with plugins.
+- **[virtual-threads-lab](https://github.com/ngpayyappilly/virtual-threads-lab)**: Java 21 virtual threads under k6 load, with metrics, traces and logs in Grafana.
+- **[eks-setup-with-terraform](https://github.com/ngpayyappilly/eks-setup-with-terraform)**: EKS across three availability zones with Terraform, EKS Blueprints and Istio.
 
-### ☁️ Cloud & Platform
-- **AWS**: IAM, EC2, S3, VPC, Transit Gateway, CloudWatch, EKS, ALB/NLB, ECS, AMIs
-- **Secrets & Security**: HashiCorp Vault, AWS KMS, OPA/Gatekeeper, Kyverno
-- **Networking**: DNS, TLS, VPC peering, Ingress/Egress gateways, VPC Endpoints
+**Building now:** flagctl, an OpenFeature-compatible feature flag platform, and SLO-driven alerting for Kubernetes microservices with Datadog.
 
----
+## Toolbox
 
-## 🏅 Certifications
+- **Platform:** Kubernetes, Docker, Helm, Istio, Envoy, Terraform, Ansible
+- **Observability and resilience:** Prometheus, Grafana, Datadog, OpenTelemetry, SLOs, chaos and load testing
+- **Cloud and security:** AWS (EKS, ECS, VPC, IAM), Vault, KMS, OPA/Gatekeeper, Kyverno
+- **Code:** Java and Spring, Python, Go, Bash
 
-[![CKA](https://images.credly.com/size/150x150/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png)](https://www.credly.com/badges/cc1f8ba8-e9d4-42e1-a064-30edb542e115)
-[![CKAD](https://images.credly.com/size/150x150/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob)](https://www.credly.com/badges/f31025e1-8054-47f1-91e2-ef63bed65d67)
-[![KCNA](https://images.credly.com/size/150x150/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png)](https://www.credly.com/badges/ed9a6f8b-426f-43a9-9034-85c17149c273)
-[![GitOps Fundamentals](https://images.credly.com/size/150x150/images/fbd71e9c-07f7-4a8b-a874-2bf5001a6dbf/blob)](https://www.credly.com/badges/41af43a3-5f31-43fe-b697-46caa7bc63f3)
+## Certifications
 
+<p>
+  <a href="https://www.credly.com/badges/cc1f8ba8-e9d4-42e1-a064-30edb542e115"><img src="https://images.credly.com/size/150x150/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="96" alt="Certified Kubernetes Administrator (CKA)"></a>
+  <a href="https://www.credly.com/badges/f31025e1-8054-47f1-91e2-ef63bed65d67"><img src="https://images.credly.com/size/150x150/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="96" alt="Certified Kubernetes Application Developer (CKAD)"></a>
+  <a href="https://www.credly.com/badges/ed9a6f8b-426f-43a9-9034-85c17149c273"><img src="https://images.credly.com/size/150x150/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" width="96" alt="Kubernetes and Cloud Native Associate (KCNA)"></a>
+  <a href="https://www.credly.com/badges/41af43a3-5f31-43fe-b697-46caa7bc63f3"><img src="https://images.credly.com/size/150x150/images/fbd71e9c-07f7-4a8b-a874-2bf5001a6dbf/blob" width="96" alt="GitOps Fundamentals"></a>
+</p>
+
+CKA (valid to Feb 2027) · CKAD (to Mar 2027) · KCNA (to Nov 2027) · GitOps Fundamentals  
 Previously held: [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/db6b5ffd-7450-47d4-b9f5-dab127360a30) (2021–2024)
 
 ---
 
-## 📌 Current Focus
-
-- 🔧 Building an OpenFeature-compatible Feature Flag Management Platform called flagctl, which can help enterprises manage their feature flags from one place.
-- 🔧 Building a developer utility CLI in Go to reduce engineering toil ([devctl](https://github.com/ngpayyappilly/devctl))
-- 🔧 Building a Terraform- and Monaco-driven [Observability As Code](https://github.com/ngpayyappilly/ObservabilityAsCode) strategy with Dynatrace
-- 📈 Integrating SLO-driven alerting into Kubernetes clusters with Datadog and Microservices
-
----
-
-## 🧰 Featured Projects
-
-### 🔹 [Observability As Code](https://github.com/ngpayyappilly/ObservabilityAsCode)
-This repository is the single source of truth for Dynatrace observability across all services in the ADO project. It owns two distinct layers, a platform layer which is applied once by the SRE team via Terraform, and an application layer which is scaffolded into every service repo automatically by the bootstrap pipeline and deployed continuously by Argo CD.
-
-### 🔹 [devctl](https://github.com/ngpayyappilly/devctl)
-A pluggable Go-based CLI tool for SREs and developers to perform quick actions like network checks, Git, Kubernetes and AWS helpers, and more.
-
-### 🔹 [eks-setup-with-terraform](https://github.com/ngpayyappilly/eks-setup-with-terraform)
-A highly available EKS cluster setup using Terraform and AWS EKS Blueprints, with Istio support. More features to be added.
-
----
-## 📊 GitHub Stats
-[![GitHub Streak](https://streak-stats.demolab.com?user=ngpayyappilly&theme=dark&hide_border=false)](https://git.io/streak-stats)
-
----
-
-## 💬 Let's Connect
-
-- 📫 [Email Me](mailto:nijomon@gmail.com)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/npayyappilly)
-- 📝 [Recent Talks & Blogs](https://medium.com/@npayyappilly)
-
----
-
-> _“Systems fail. What matters is how gracefully they recover.”_  
-> — My philosophy as an SRE
-
-
-<!--
-**nijogeorgep/nijogeorgep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> _“Systems fail. What matters is how gracefully they recover.”_
